@@ -2,5 +2,9 @@ a=10
 b=15
 c=a+b
 b=b-a
+e=a*b
+f=a/b
 print(b)
 print(c)
+print(e)
+print(f)
